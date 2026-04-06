@@ -1,0 +1,174 @@
+/* --- Global Styling & Typography --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6; /* Warna latar belakang lembut */
+    color: #333;
+    margin: 0;
+    padding: 40px 20px;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+h2 {
+    color: #007bff; /* Warna biru profesional */
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+    margin-top: 0;
+    text-align: center;
+}
+
+/* --- Button / Link Styling --- */
+a {
+    color: #007bff;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+/* Styling untuk tombol "Tambah Data" */
+p a {
+    display: inline-block;
+    background-color: #28a745; /* Warna hijau */
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+p a:hover {
+    background-color: #1e7e34;
+    text-decoration: none;
+}
+
+/* --- Table Styling --- */
+table {
+    width: 90%;
+    max-width: 1000px;
+    border-collapse: collapse;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Efek bayangan */
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden; /* Penting untuk border-radius */
+    margin: 0 auto;
+}
+
+/* Table Header */
+th {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 15px;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+/* Table Row Data */
+td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #ddd;
+    font-size: 15px;
+    text-align: center;
+}
+
+/* Hover effect pada baris data */
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Menghilangkan border bawah pada baris terakhir */
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* Styling untuk link Tindakan di dalam tabel */
+td a {
+    display: inline-block;
+    padding: 6px 12px;
+    margin-right: 8px;
+    border-radius: 4px;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Tombol Ubah - Warna Biru */
+td a[href*="ubah"] {
+    background-color: #007bff;
+    border: 1px solid #007bff;
+}
+
+td a[href*="ubah"]:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Tombol Hapus - Warna Merah */
+td a[href*="hapus"] {
+    background-color: #dc3545;
+    border: 1px solid #dc3545;
+}
+
+td a[href*="hapus"]:hover {
+    background-color: #c82333;
+    border-color: #c82333;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* --- Form Styling (untuk tambah_form.php dan ubah_data.php) --- */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+form table {
+    width: 60%; /* Membuat form tidak terlalu lebar */
+    max-width: 500px;
+    margin-top: 20px;
+    border: 1px solid #ddd;
+}
+
+form table td {
+    border: none;
+}
+
+input[type="text"],
+input[type="submit"] {
+    padding: 10px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+input[type="submit"] {
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    border: none;
+    margin-top: 10px;
+}
+
+input[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+/* Tambahan untuk tata letak Form */
+form table tr td:first-child {
+    width: 30%;
+    font-weight: bold;
+}
